@@ -6,8 +6,8 @@
 
 # <center>Lila & Lola's Ecommerce Performance<center> 
 
-Link to Presentation discussing insights: 
-Link to Tableau: 
+Link to Presentation discussing insights: "https://www.canva.com/design/DAG45NgFkgE/ubFKUtELAQiRGTUBb8HmQw/edit" 
+
 
 ## <center>Client Background<center>
 
@@ -23,7 +23,6 @@ Reporting to the co-founders, an in depth analysis was conducted to evaluate **L
 - **Comparative Analysis**: Comparing average sale price of products between Lila & Lola and the top competitior in E-commerce fashion industry. 
 
 ## <center>Executive Summary<center> 
-- image of first metric (e.g: Dashboard)
 
   1. **Revenue Growth and Peak Performance**
         - Lila & Lola's total revenue is $298,615.
@@ -37,12 +36,11 @@ Reporting to the co-founders, an in depth analysis was conducted to evaluate **L
       - Increase sale prices for products Navy Floral Light Halter and Black Crepe Business Jacket because currently sale prices are losing profit for Lila & Lola.
       - Increase marketing strategies towards men clothing in January. 
 
-### Dataset Structure and ERD
-- image of ERD   
+### Dataset Structure and ERD  
+<img src="Visuals/ER Diagram.png" alt="Centered Image" width="500" height="300"> 
 
 ## Insights Deep Dive
 ### Monthly Profitability 
-- image of sale trend graph 
 Divided by 3 subheaders with 2-3 bullet points for each
 - The total profit generated was $79,235. The total inventory cost was $219,380 and sale price total was $298,615. 
 - March 2023 was the standout month since it has the highest revenue growth with $124,570 and a profit of $45,040.
@@ -50,7 +48,6 @@ Divided by 3 subheaders with 2-3 bullet points for each
 - February was last with $13845 profit.
 
 ### Product Performance 
-- image of product performance graph 
 Divided by 3 subheaders with 2-3 bullet points for each
 - **The lowest product units are making the most profit.**
   - The White Ellery Wedding Gown product was the second to the least units sold (36 units) and it didnt sell any units January which is the most popular month. However, Lila & Lola gained the most profit from this product with $28,800.
